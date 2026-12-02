@@ -3,17 +3,15 @@ module github.com/skycoin/skycoin-cx-fiber
 go 1.27.4
 
 require (
-	github.com/skycoin/skycoin v0.28.9-0.20261130032753-b1d88e4d3789
-	github.com/skycoin/skycoin-cx v0.9.0-alpha2.0.20261202200712-a1bca3f653cb
+	github.com/skycoin/skycoin v0.28.9-0.20261202205804-946a7d56e0a5
+	github.com/skycoin/skycoin-cx v0.9.0-alpha2.0.20261202211758-d3129e070675
 )
 
 require (
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992 // indirect
 	github.com/0magnet/bbolt v1.5.1-0.20261004204806-45fff0d5382d // indirect
 	github.com/0magnet/bottle v0.0.1-0.20261128194400-933074d2002b // indirect
-	github.com/0magnet/coloredcobra v1.0.4-0.20261012213101-faa6bd8f94c5 // indirect
-	github.com/0magnet/u-root v0.16.1-0.20261003214924-44e47b732754 // indirect
-	github.com/0magnet/websh v0.0.1-0.20261202193304-984105f67b56 // indirect
+	github.com/0magnet/websh v0.0.1-0.20261202210137-407db2a23c45 // indirect
 	github.com/benhoyt/goawk v1.32.0 // indirect
 	github.com/blang/semver v3.5.1+incompatible // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
@@ -25,6 +23,7 @@ require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/itchyny/gojq v0.12.20 // indirect
 	github.com/itchyny/timefmt-go v0.1.9 // indirect
+	github.com/ivanpirog/coloredcobra v1.0.2-0.20261108023330-9f19e1d2ab67 // indirect
 	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/klauspost/cpuid/v2 v2.0.9 // indirect
 	github.com/madelynnblue/go-dsp v1.0.0 // indirect
@@ -37,6 +36,7 @@ require (
 	github.com/skycoin/gltext v0.0.0-20200425002731-afdd8ff94e14 // indirect
 	github.com/spf13/cobra v1.10.2 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
+	github.com/u-root/u-root v0.16.1-0.20261202061034-b65ce18830e6 // indirect
 	golang.org/x/crypto v0.59.0 // indirect
 	golang.org/x/image v0.48.0 // indirect
 	golang.org/x/mobile v0.0.0-20261117202452-47699113848a // indirect
