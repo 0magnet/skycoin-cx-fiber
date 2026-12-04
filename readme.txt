@@ -177,3 +177,37 @@ the new ones.
 The publisher log a.log shows "cx-fiber: block N published with M
 transactions". A peer that refuses a block logs "block N refused" with the
 reason and stays at the block before.
+
+Dependency graph
+----------------
+
+Made with [goda](https://github.com/loov/goda):
+
+```
+go run github.com/loov/goda@latest graph github.com/skycoin/skycoin-cx-fiber/... | dot -Tsvg -o docs/skycoin-cx-fiber-goda-graph.svg
+```
+
+![Dependency Graph](docs/skycoin-cx-fiber-goda-graph.svg "github.com/skycoin/skycoin-cx-fiber Dependency Graph")
+
+Lines of code
+-------------------
+
+Made with [gocloc](https://github.com/hhatto/gocloc) (excludes `vendor/`, `node_modules/`, `.git/`):
+
+```
+gocloc --not-match-d='(vendor|node_modules|\.git)' .
+```
+
+```
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+Go                               9            175            300           2662
+Markdown                         1             36              0            143
+Plain Text                       1             47              0            132
+YAML                             1              0              4             44
+Makefile                         1             12              2             27
+-------------------------------------------------------------------------------
+TOTAL                           13            270            306           3008
+-------------------------------------------------------------------------------
+```
