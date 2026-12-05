@@ -259,8 +259,8 @@ func (fiber *chainTestFiber) chainTestFiberResults(t *testing.T, block coin.Sign
 		t.Fatalf("the block has %d calls, want %d", len(checked.LedgerBlockCalls), len(codes))
 	}
 	for index, call := range checked.LedgerBlockCalls {
-		if call.LedgerCallResult.CallResultRefusalCode != codes[index] {
-			t.Errorf("call %q: refusal code %d (%s), want %d", call.LedgerCallText, call.LedgerCallResult.CallResultRefusalCode, call.LedgerCallMessage, codes[index])
+		if call.LedgerCallResult.CallResultRefusalCode != codes[index] { //nolint:gosec // the length of codes is checked above
+			t.Errorf("call %q: refusal code %d (%s), want %d", call.LedgerCallText, call.LedgerCallResult.CallResultRefusalCode, call.LedgerCallMessage, codes[index]) //nolint:gosec // the length of codes is checked above
 		}
 	}
 	return checked
